@@ -1,4 +1,63 @@
 {
+    "202503": {
+        "Staff": [
+            {
+                "name": "סידורנקו פבל",
+                "email": "sidpav@gmail.com,sidorenko@technion.ac.il",
+                "title": "מרצה - אחראי מקצוע"
+            },
+            {
+                "name": "שפרן רועי",
+                "email": "roeyshafran@campus.technion.ac.il",
+                "title": "מתרגל - עם הרשאות מרצה אחראי"
+            }
+        ],
+        "Exam_A": {
+            "students": "33",
+            "passFail": "25\/8",
+            "passPercent": "76",
+            "min": "27",
+            "max": "99.5",
+            "average": "72.273",
+            "median": "72"
+        },
+        "Final_A": {
+            "students": "33",
+            "passFail": "30\/3",
+            "passPercent": "91",
+            "min": "42",
+            "max": "100",
+            "average": "77.667",
+            "median": "78"
+        },
+        "Exam_B": {
+            "students": "18",
+            "passFail": "8\/10",
+            "passPercent": "44",
+            "min": "30",
+            "max": "89",
+            "average": "54.722",
+            "median": "51.5"
+        },
+        "Final_B": {
+            "students": "18",
+            "passFail": "13\/5",
+            "passPercent": "72",
+            "min": "41",
+            "max": "91",
+            "average": "63.167",
+            "median": "61"
+        },
+        "Finals": {
+            "students": "33",
+            "passFail": "30\/3",
+            "passPercent": "91",
+            "min": "42",
+            "max": "100",
+            "average": "77.667",
+            "median": "78"
+        }
+    },
     "202502": {
         "Staff": [
             {
