@@ -1,4 +1,55 @@
 {
+    "202502": {
+        "Staff": [
+            {
+                "name": "בן פורת עומר",
+                "email": "omerbp@technion.ac.il,omerbp@campus.technion.ac.il",
+                "title": "מרצה - אחראי מקצוע"
+            },
+            {
+                "name": "רוס יהושע",
+                "email": "joshua.ross@campus.technion.ac.il",
+                "title": "מתרגל - עם הרשאות מרצה אחראי"
+            },
+            {
+                "name": "בלום גילאי",
+                "email": "gilai.blum@campus.technion.ac.il",
+                "title": "מתרגל"
+            },
+            {
+                "name": "גריצמן אלה",
+                "email": "ella.g@technion.ac.il",
+                "title": "סגל מנהלי - עם הרשאות מרצה אחראי"
+            }
+        ],
+        "Final_A": {
+            "students": "153",
+            "passFail": "114\/39",
+            "passPercent": "75",
+            "min": "49",
+            "max": "100",
+            "average": "71.366",
+            "median": "72"
+        },
+        "Final_B": {
+            "students": "99",
+            "passFail": "68\/31",
+            "passPercent": "69",
+            "min": "24",
+            "max": "100",
+            "average": "63.909",
+            "median": "62"
+        },
+        "Finals": {
+            "students": "208",
+            "passFail": "160\/48",
+            "passPercent": "77",
+            "min": "24",
+            "max": "100",
+            "average": "71.667",
+            "median": "71.5"
+        }
+    },
     "202402": {
         "Staff": [
             {
