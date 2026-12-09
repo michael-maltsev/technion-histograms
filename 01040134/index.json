@@ -1,4 +1,54 @@
 {
+    "202503": {
+        "Staff": [
+            {
+                "name": "כהן יוסף",
+                "email": "coheny@technion.ac.il",
+                "title": "מרצה - אחראי מקצוע"
+            },
+            {
+                "name": "בן יהודה טל",
+                "email": "stalby@campus.technion.ac.il",
+                "title": "מתרגל"
+            }
+        ],
+        "Exam_A": {
+            "students": "38",
+            "passFail": "16\/22",
+            "passPercent": "42",
+            "min": "11",
+            "max": "97",
+            "average": "52.868",
+            "median": "51"
+        },
+        "Final_A": {
+            "students": "38",
+            "passFail": "20\/18",
+            "passPercent": "53",
+            "min": "11",
+            "max": "97",
+            "average": "54.842",
+            "median": "56.5"
+        },
+        "Exam_B": {
+            "students": "40",
+            "passFail": "35\/5",
+            "passPercent": "88",
+            "min": "40",
+            "max": "98",
+            "average": "69.275",
+            "median": "69"
+        },
+        "Final_B": {
+            "students": "40",
+            "passFail": "39\/1",
+            "passPercent": "98",
+            "min": "45",
+            "max": "100",
+            "average": "76.575",
+            "median": "76.5"
+        }
+    },
     "202502": {
         "Staff": [
             {
