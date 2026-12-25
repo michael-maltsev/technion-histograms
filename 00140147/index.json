@@ -7,6 +7,11 @@
                 "title": "מרצה - אחראי מקצוע"
             },
             {
+                "name": "אל ולי פיסל",
+                "email": "faisal.al@technion.ac.il",
+                "title": "מרצה"
+            },
+            {
                 "name": "שביט שרית",
                 "email": "sarits@technion.ac.il",
                 "title": "סגל מנהלי - עם הרשאות מרצה אחראי"
@@ -29,6 +34,33 @@
             "max": "94",
             "average": "40.804",
             "median": "42"
+        },
+        "Exam_B": {
+            "students": "58",
+            "passFail": "34\/24",
+            "passPercent": "59",
+            "min": "0",
+            "max": "98",
+            "average": "54.638",
+            "median": "60"
+        },
+        "Final_B": {
+            "students": "58",
+            "passFail": "34\/24",
+            "passPercent": "59",
+            "min": "0",
+            "max": "94",
+            "average": "56.345",
+            "median": "66"
+        },
+        "Finals": {
+            "students": "103",
+            "passFail": "73\/30",
+            "passPercent": "71",
+            "min": "0",
+            "max": "94",
+            "average": "61.564",
+            "median": "69"
         }
     },
     "202401": {

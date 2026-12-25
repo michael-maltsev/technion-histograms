@@ -1,4 +1,40 @@
 {
+    "202501": {
+        "Staff": [
+            {
+                "name": "גריסרו יחזקאל (חזי)",
+                "email": "hezi@technion.ac.il",
+                "title": "מרצה - אחראי מקצוע"
+            }
+        ],
+        "Exam_A": {
+            "students": "14",
+            "passFail": "4\/10",
+            "passPercent": "29",
+            "min": "7",
+            "max": "85",
+            "average": "43",
+            "median": "36"
+        },
+        "Final_A": {
+            "students": "14",
+            "passFail": "5\/9",
+            "passPercent": "36",
+            "min": "20",
+            "max": "90",
+            "average": "54.429",
+            "median": "49"
+        },
+        "Finals": {
+            "students": "15",
+            "passFail": "14\/1",
+            "passPercent": "93",
+            "min": "0",
+            "max": "95",
+            "average": "70.333",
+            "median": "71"
+        }
+    },
     "202401": {
         "Staff": [
             {
